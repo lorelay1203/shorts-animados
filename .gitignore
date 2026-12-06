@@ -1,0 +1,12 @@
+.privado/
+referencias-personales/
+.env
+.env.*
+*.mp4
+*.mov
+*.m4v
+*.wav
+*.blend
+*.blend1
+frames/
+__pycache__/
